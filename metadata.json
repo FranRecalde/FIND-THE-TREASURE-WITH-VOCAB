@@ -1,0 +1,6 @@
+{
+  "name": "Find the Treasure",
+  "description": "An interactive vocabulary game and structured prompt generator built specifically for Spanish educators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
